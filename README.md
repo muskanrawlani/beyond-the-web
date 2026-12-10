@@ -6,7 +6,7 @@
 
 ## 🌐 Live Demo
 
-[View Live Website](https://YOUR-USERNAME.github.io/beyond-the-web/)
+https://muskanrawlani.github.io/beyond-the-web/
 
 ## 📌 About the Project
 
