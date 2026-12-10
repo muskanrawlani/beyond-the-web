@@ -1,29 +1,33 @@
-# Beyond the Web 🕷️
+# 🕷️ Beyond the Web
 
-*A cinematic web experience inspired by The Amazing Spider-Man 2.*
+### A Cinematic Web Experience Inspired by The Amazing Spider-Man 2
 
-## About the Project
+**Beyond the Web** is a movie-inspired landing page developed using HTML and CSS. It features a cinematic split-screen layout with a bold visual presentation, movie description, and a minimal user interface.
 
-Beyond the Web is a movie-themed landing page created using HTML and CSS. It features a cinematic split-screen layout, a dark background, movie information, and an interactive-style Watch Now button.
+## 🌐 Live Demo
 
-The project focuses on practising frontend fundamentals, CSS styling, Flexbox, and background image positioning.
+[View Live Website](https://YOUR-USERNAME.github.io/beyond-the-web/)
 
-## Features
+## 📌 About the Project
 
-- Responsive split-screen layout
-- Cinematic movie-inspired design
-- Custom typography and styling
-- Background image using an external image URL
-- Hover effect on the Watch Now button
-- Minimal and clean user interface
+This project is a frontend development practice project inspired by *The Amazing Spider-Man 2*. The main goal was to create an attractive movie landing page while exploring the fundamentals of web design and styling.
 
-## Technologies Used
+## ✨ Features
+
+- Cinematic split-screen layout
+- Movie-inspired visual design
+- Custom background image
+- Clean typography and spacing
+- Interactive hover effect on the button
+- Simple and minimal interface
+
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - CSS Flexbox
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 beyond-the-web/
@@ -33,33 +37,20 @@ beyond-the-web/
 └── README.md
 ```
 
-**Note:** The background image is loaded directly through an external Pinterest image URL in the CSS file, so no separate image file is stored in the project folder.
 
-## Getting Started
+## 📚 What I Learned
 
-1. Clone this repository:
+- Structuring webpages using HTML
+- Styling layouts using CSS
+- Working with Flexbox
+- Positioning and sizing background images
+- Creating hover effects
+- Publishing a website using GitHub Pages
 
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/beyond-the-web.git
-   ```
+## 🖼️ Image Credits
 
-2. Open the project folder.
-3. Open `index.html` in your browser.
+The background image is sourced from Pinterest and used through an external image URL.
 
-## Learning Outcomes
+---
 
-- Understanding HTML page structure
-- Working with CSS Flexbox
-- Using background images and positioning
-- Styling buttons and hover effects
-- Creating a split-screen landing page
-
-## Inspiration
-
-Inspired by *The Amazing Spider-Man 2*.
-
-## Author
-
-Created as a frontend development practice project.
-
-**Beyond the Web — Where creativity meets code.**
+*Beyond the Web — Where creativity meets code.* 🕸️
